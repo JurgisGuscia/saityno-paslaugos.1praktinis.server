@@ -1,0 +1,6 @@
+<!ELEMENT Books (book+)>
+<!ELEMENT book (id, title, genres)>
+<!ELEMENT id (#PCDATA)>
+<!ELEMENT title (#PCDATA)>
+<!ELEMENT genres (genre+)>
+<!ELEMENT genre (#PCDATA)>

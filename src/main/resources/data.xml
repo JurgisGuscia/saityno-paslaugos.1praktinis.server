@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Books xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:noNamespaceSchemaLocation="data.xsd">
+
+    <book>
+        <id>1</id>
+        <title>The Silent Algorithm</title>
+        <genres>
+            <genre>Science Fiction</genre>
+            <genre>Technology</genre>
+            <genre>Thriller</genre>
+        </genres>
+    </book>
+
+    <book>
+        <id>2</id>
+        <title>Gardens of the Mind</title>
+        <genres>
+            <genre>Nonfiction</genre>
+            <genre>Psychology</genre>
+            <genre>Self-Improvement</genre>
+            <genre>Health</genre>
+        </genres>
+    </book>
+
+    <book>
+        <id>3</id>
+        <title>Empire of Ash and Ink</title>
+        <genres>
+            <genre>Fantasy</genre>
+            <genre>Adventure</genre>
+            <genre>Historical Fiction</genre>
+            <genre>Drama</genre>
+            <genre>Mythology</genre>
+        </genres>
+    </book>
+
+    <book>
+        <id>4</id>
+        <title>Balance Sheets and Broken Promises</title>
+        <genres>
+            <genre>Business</genre>
+            <genre>Finance</genre>
+            <genre>Economics</genre>
+        </genres>
+    </book>
+
+    <book>
+        <id>5</id>
+        <title>Cloud Fortresses</title>
+        <genres>
+            <genre>Technology</genre>
+            <genre>Cybersecurity</genre>
+            <genre>Networking</genre>
+            <genre>Cloud Computing</genre>
+        </genres>
+    </book>
+
+    <book>
+        <id>6</id>
+        <title>Signals in the Brain</title>
+        <genres>
+            <genre>Neuroscience</genre>
+            <genre>Psychology</genre>
+            <genre>Research</genre>
+        </genres>
+    </book>
+
+    <book>
+        <id>7</id>
+        <title>Engines of Tomorrow</title>
+        <genres>
+            <genre>Engineering</genre>
+            <genre>Mechanics</genre>
+            <genre>Materials Science</genre>
+            <genre>Education</genre>
+        </genres>
+    </book>
+
+    <book>
+        <id>8</id>
+        <title>Designing Delight</title>
+        <genres>
+            <genre>Design</genre>
+            <genre>UX</genre>
+            <genre>Digital Media</genre>
+        </genres>
+    </book>
+
+    <book>
+        <id>9</id>
+        <title>The Long Courtroom</title>
+        <genres>
+            <genre>Law</genre>
+            <genre>Ethics</genre>
+            <genre>Criminal Justice</genre>
+            <genre>International Relations</genre>
+        </genres>
+    </book>
+
+    <book>
+        <id>10</id>
+        <title>Learning Machines</title>
+        <genres>
+            <genre>Artificial Intelligence</genre>
+            <genre>Machine Learning</genre>
+            <genre>Data Science</genre>
+            <genre>Big Data</genre>
+            <genre>Deep Learning</genre>
+        </genres>
+    </book>
+
+</Books>

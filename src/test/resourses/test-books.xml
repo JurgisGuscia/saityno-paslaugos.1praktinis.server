@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Books>
+    <book>
+        <id>1</id>
+        <title>Test</title>
+        <genres>
+            <genre>A</genre>
+            <genre>B</genre>
+            <genre>C</genre>
+        </genres>
+    </book>
+</Books>
